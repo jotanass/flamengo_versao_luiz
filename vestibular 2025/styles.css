@@ -1,0 +1,234 @@
+/* Resetando margens e padding */
+* { /* Seleciona todos os elementos da página */
+    margin: 0; /* Remove a margem padrão */
+    padding: 0; /* Remove o espaçamento interno padrão */
+    box-sizing: border-box; /* Inclui padding e borda no cálculo do tamanho total do elemento */
+    text-decoration: none; /* Remove sublinhado de links */
+}
+
+html {
+    scroll-behavior: smooth; /* Rolagem suave ao clicar em links de navegação */
+}
+
+/* Corpo da página */
+body {
+    font-family: 'Poppins', sans-serif; /* Fonte usada no site */
+    background-color: #001C43; /* Cor de fundo azul escuro */
+    color: #ffffff; /* Cor do texto padrão em branco */
+}
+
+/* Estilo do Banner */
+.banner {
+    width: 100%; /* O banner ocupa toda a largura */
+    height: auto; /* Altura ajustada automaticamente */
+    max-height: 1080px; /* Limite máximo de altura */
+    object-fit: cover; /* Mantém proporção e cobre toda a área */
+}
+
+/* Menu */
+.menu {
+    position: fixed; /* Fixa o menu no topo da tela */
+    top: 0; /* Alinhado ao topo */
+    left: 0; /* Alinhado à esquerda */
+    width: 100%; /* Ocupa toda a largura */
+    display: flex; /* Organiza itens em linha */
+    justify-content: space-between; /* Espaço entre logo e links */
+    align-items: center; /* Centraliza verticalmente */
+    padding: 12px 24px; /* Espaçamento interno do menu */
+    background: rgba(0, 0, 0, 0.7); /* Fundo preto com transparência */
+    backdrop-filter: blur(6px); /* Efeito de vidro desfocado */
+    z-index: 1000; /* Mantém acima de outros elementos */
+}
+
+.menu ul {
+    list-style: none; /* Remove marcadores da lista */
+    display: flex; /* Exibe os itens lado a lado */
+    gap: 18px; /* Espaçamento entre os itens */
+    margin: 0; /* Remove margem da lista */
+    padding: 0; /* Remove padding da lista */
+}
+
+.menu ul li a {
+    color: #ffffff; /* Cor branca para os links */
+    font-size: 20px; /* Tamanho da fonte */
+    text-decoration: none; /* Remove sublinhado */
+    transition: color 0.3s; /* Animação suave ao mudar de cor */
+    padding: 15px; /* Espaçamento interno dos links */
+}
+
+.menu ul li a:hover {
+    color: #bad7fa; /* Cor azul clara ao passar o mouse */
+}
+
+.logo {
+    width: 120px; /* Tamanho da logo */
+}
+
+/* Seção de cursos */
+.cursos {
+    padding: 50px 20px; /* Espaçamento interno */
+    text-align: center; /* Centraliza o texto */
+}
+
+.cursos h2 {
+    font-size: 32px; /* Título maior */
+    margin-bottom: 40px; /* Espaçamento abaixo do título */
+    color: #ffffff; /* Cor branca */
+}
+
+.cards {
+    display: flex; /* Organiza os cards lado a lado */
+    flex-wrap: wrap; /* Quebra linha se faltar espaço */
+    justify-content: center; /* Centraliza os cards */
+    gap: 20px; /* Espaço entre eles */
+}
+
+.card {
+    background-color: #ffffff; /* Fundo branco */
+    width: 360px; /* Largura fixa */
+    border-radius: 10px; /* Bordas arredondadas */
+    padding: 20px; /* Espaço interno */
+    text-align: center; /* Texto centralizado */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra leve */
+    transition: transform 0.3s ease-in-out; /* Animação ao passar o mouse */
+    display: flex; /* Layout flexível */
+    flex-direction: column; /* Coluna (img, título, texto, botão) */
+    justify-content: space-between; /* Espaça os elementos verticalmente */
+}
+
+.card img {
+    width: 100%; /* Imagem ocupa toda a largura do card */
+    height: 200px; /* Altura fixa */
+    object-fit: cover; /* Ajusta a imagem */
+    border-radius: 8px; /* Bordas arredondadas */
+}
+
+.card h3 {
+    margin-top: 15px; /* Espaço acima do título */
+    font-size: 22px; /* Tamanho da fonte */
+    color: #001C43; /* Azul escuro */
+    font-weight: bold; /* Negrito */
+}
+
+.card p {
+    font-size: 14px; /* Texto menor */
+    color: #333; /* Cinza escuro */
+    margin: 15px 0; /* Espaçamento vertical */
+}
+
+.btn {
+  background-color: #001C43; /* Fundo azul escuro */
+  color: #fff; /* Texto branco */
+  padding: 8px 16px; /* Espaçamento interno */
+  border-radius: 4px; /* Bordas arredondadas */
+  text-decoration: none; /* Remove sublinhado */
+  font-weight: bold; /* Negrito */
+}
+
+.btn:hover {
+    background-color: #033252; /* Azul mais claro ao passar o mouse */
+}
+
+.card:hover {
+    transform: scale(1.1); /* Sobe o card ao passar o mouse */
+}
+
+/* Seção de notícias */
+#noticias {
+    text-align: center; /* Centraliza os textos */
+    padding: 40px 20px; /* Espaçamento interno */
+    background-color: #fff; /* Fundo branco */
+}
+
+#noticias h2 {
+    font-size: 24px; /* Título médio */
+    color: #001C43; /* Azul escuro */
+    margin-bottom: 20px; /* Espaçamento abaixo */
+}
+
+.noticia {
+    height: auto; /* Altura automática */
+    width: 400px; /* Largura do card de notícia */
+    position: relative; /* Permite posicionar filhos */
+    border-radius: 10px; /* Bordas arredondadas */
+    overflow: hidden; /* Esconde conteúdo que passar do card */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Sombra */
+    transition: transform 0.3s ease; /* Animação suave */
+}
+
+.noticia p{
+    color: black; /* Texto preto */
+    font-size: 18px; /* Texto pequeno */
+    padding: 10px; /* Espaçamento interno */
+}
+
+.noticia:hover {
+    transform: scale(1.05); /* Aumenta levemente ao passar o mouse */
+}
+
+.noticia img {
+    width: 100%; /* Imagem ocupa toda a largura */
+    height: 180px; /* Altura fixa */
+    object-fit: cover; /* Ajusta imagem ao card */
+}
+
+/* Seção de formulário */
+#formulario {
+  padding: 20px; /* Espaçamento interno */
+  text-align: center; /* Centraliza o texto */
+  max-width: 400px; /* Largura máxima */
+  margin: 30px auto; /* Centraliza na página */
+  color: #fff; /* Texto branco */
+}
+
+#formulario h2 {
+  font-size: 22px; /* Tamanho do título */
+  margin-bottom: 15px; /* Espaço abaixo */
+}
+
+#btn-envia{
+    margin-top: 10px; /* Espaço acima */
+    background-color: white; /* Fundo branco */
+    color: black; /* Texto preto */
+}
+
+#btn-envia:hover{
+    background-color: black; /* Fundo preto */
+    color: white; /* Texto branco */
+    scale: 1.1; /* Aumenta tamanho */
+    transition: 0.2s; /* Animação rápida */
+}
+
+.input {
+  margin-bottom: 15px; /* Espaço entre inputs */
+}
+
+.input input {
+  width: 100%; /* Ocupa toda a largura */
+  padding: 8px; /* Espaçamento interno */
+  font-size: 14px; /* Tamanho do texto */
+  border: 1px solid #002d56; /* Borda azul escuro */
+  border-radius: 5px; /* Bordas arredondadas */
+  background-color: #003366; /* Fundo azul */
+  color: #fff; /* Texto branco */
+}
+
+/* Botão */
+button {
+  background-color: #001C43; /* Fundo azul escuro */
+  color: #fff; /* Texto branco */
+  padding: 8px 16px; /* Espaçamento interno */
+  border: none; /* Sem borda */
+  border-radius: 5px; /* Bordas arredondadas */
+  font-weight: bold; /* Negrito */
+  cursor: pointer; /* Cursor de mãozinha */
+}
+
+/* Rodapé */
+footer {
+  background-color: #010d1f39; /* Fundo azul transparente */
+  color: #fff; /* Texto branco */
+  padding: 20px; /* Espaçamento interno */
+  text-align: center; /* Texto centralizado */
+  font-size: 8px; /* Texto bem pequeno */
+}
